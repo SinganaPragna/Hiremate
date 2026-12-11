@@ -1,70 +1,188 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Hiremate – Resume Screening & Application Tracking System
 
-## Available Scripts
+## 1. Project Overview
 
-In the project directory, you can run:
+Hiremate is a web-based Resume Screening and Application Tracking System designed to simplify and improve the recruitment process. It helps recruiters identify suitable candidates by automatically analyzing resumes and comparing them with specific job descriptions using Natural Language Processing (NLP) techniques.
 
-### `npm start`
+In traditional recruitment, recruiters spend considerable time manually reviewing multiple resumes to identify candidates whose skills, qualifications, and experience match job requirements. Hiremate addresses this challenge by automating the resume screening process and providing a more efficient way to evaluate candidates.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The application uses the Sentence Transformers model (all-MiniLM-L6-v2) to generate semantic embeddings from resumes and job descriptions. Cosine Similarity is then applied to measure the semantic similarity between them and generate matching scores.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Recruiters can use these scores to evaluate candidate relevance, shortlist potentially suitable applicants, and manage application statuses through a centralized platform.
 
-### `npm test`
+## 2. Problem Statement
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Recruiters often receive a large number of resumes for a single job opening. Manually reviewing each resume and comparing candidate qualifications with job requirements is time-consuming and requires significant effort.
 
-### `npm run build`
+Traditional keyword-based screening methods may also overlook suitable candidates when their skills or experience are described using different words or terminology.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Hiremate aims to overcome these challenges by introducing NLP-based semantic resume matching, automated candidate evaluation, and application tracking functionality.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 3. Objectives
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Automate the initial resume screening process.
+- Reduce the manual effort involved in reviewing multiple resumes.
+- Match candidate resumes with relevant job descriptions.
+- Apply NLP techniques to understand the semantic meaning of resume content.
+- Generate similarity scores to support candidate evaluation.
+- Provide an organized platform for managing candidate applications.
+- Improve the efficiency of the recruitment workflow.
 
-### `npm run eject`
+## 4. Key Features
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- **Resume Upload:** Allows recruiters to upload candidate resumes through the web application.
+- **Job Description Management:** Enables recruiters to add and manage job descriptions.
+- **Resume Parsing:** Extracts relevant textual information from uploaded resumes.
+- **Semantic Resume Matching:** Uses Sentence Transformers to understand and compare resume and job description content.
+- **Similarity Score Generation:** Applies Cosine Similarity to calculate matching scores.
+- **Candidate Evaluation:** Helps recruiters identify candidates whose profiles are relevant to job requirements.
+- **Application Tracking:** Allows recruiters to manage and monitor candidate application statuses.
+- **Centralized Management:** Provides an organized interface for handling recruitment-related information.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 5. Technologies Used
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+| Category | Technologies |
+|---|---|
+| Frontend | React.js |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| NLP Service | Python, Flask |
+| NLP Model | Sentence Transformers |
+| Pre-trained Model | all-MiniLM-L6-v2 |
+| Similarity Technique | Cosine Similarity |
+| Cloud Storage | Cloudinary |
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 6. System Workflow
 
-## Learn More
+1. The recruiter accesses the Hiremate web application.
+2. The recruiter uploads candidate resumes.
+3. The recruiter provides the relevant job description.
+4. The backend processes the uploaded resume and communicates with the Python Flask NLP service.
+5. The system extracts the relevant textual information from the resume.
+6. The Sentence Transformers model (all-MiniLM-L6-v2) converts the resume and job description text into semantic embeddings.
+7. Cosine Similarity measures the similarity between the generated embeddings.
+8. The system generates a matching score to help evaluate candidate relevance.
+9. Recruiters can review candidate information and manage application statuses.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 7. Project Architecture
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Hiremate follows a full-stack architecture consisting of a frontend, backend, database, and NLP processing service.
 
-### Code Splitting
+- **Frontend Layer:** React.js provides the user interface for resume uploads, job description management, candidate evaluation, and application tracking.
+- **Backend Layer:** Node.js and Express.js handle application requests, business logic, and communication between the frontend, database, and NLP service.
+- **Database Layer:** MongoDB stores application-related information and candidate records.
+- **NLP Processing Layer:** Python and Flask handle resume and job description text processing, semantic embedding generation, and similarity calculations.
+- **Cloud Storage Layer:** Cloudinary is used for cloud-based file storage.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 8. Screenshots
 
-### Analyzing the Bundle Size
+### Login Page
+![Login Page](screenshots/login.png)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
 
-### Making a Progressive Web App
+### Resume Upload
+![Resume Upload](screenshots/resume-upload.png)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Job Description
+![Job Description](screenshots/job-description.png)
 
-### Advanced Configuration
+### Resume Matching Score
+![Resume Matching Score](screenshots/matching-score.png)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Application Tracking
+![Application Tracking](screenshots/application-tracking.png)
 
-### Deployment
+## 9. Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```text
+Hiremate/
+│
+├── frontend/
+│   ├── src/
+│   └── package.json
+│
+├── backend/
+│   ├── routes/
+│   ├── controllers/
+│   └── package.json
+│
+├── python-service/
+│   ├── app.py
+│   └── requirements.txt
+│
+├── screenshots/
+│
+├── .gitignore
+└── README.md
+```
 
-### `npm run build` fails to minify
+*Note: Update the folder and file names above to match your actual project structure.*
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 10. Installation and Setup
+
+### Prerequisites
+
+- Node.js and npm
+- Python 3.x
+- MongoDB
+- Git
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/SinganaPragna/Hiremate.git
+cd Hiremate
+```
+
+### Step 2: Install Backend Dependencies
+
+```bash
+cd backend
+npm install
+```
+
+### Step 3: Install Frontend Dependencies
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+```
+
+### Step 4: Set Up the Python NLP Service
+
+Navigate to the Python service directory and install the required dependencies:
+
+```bash
+cd python-service
+pip install -r requirements.txt
+```
+
+### Step 5: Configure Environment Variables
+
+Create the required `.env` files and configure the environment variables needed by your application, such as:
+
+- MongoDB connection string
+- JWT secret
+- Cloudinary credentials
+- NLP service configuration
+
+Never upload actual passwords, API keys, or secret credentials to GitHub.
+
+### Step 6: Run the Application
+
+Start the backend, frontend, and Python Flask service in their respective terminals using the commands configured in your project.
+
+## 11. Future Enhancements
+
+- Improve resume parsing accuracy and support additional resume formats.
+- Introduce advanced candidate filtering based on skills and experience.
+- Provide detailed recruitment analytics and reports.
+- Enhance candidate recommendations using additional NLP techniques.
+- Add advanced search and filtering capabilities.
+- Improve the overall recruitment management experience.
+
