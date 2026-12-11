@@ -1,0 +1,225 @@
+/* ================= PAGE ================= */
+
+.hr-page {
+  min-height: 100vh;
+  padding: 90px 40px 40px;
+  background: radial-gradient(circle at top, #0f2a33, #020617);
+  color: #e5e7eb;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* ================= JD CARD ================= */
+
+.jd-card {
+  max-width: 720px;
+  margin: 0 auto 40px;
+  padding: 28px;
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  position: relative;
+  z-index: 2;
+}
+
+.jd-card select,
+.jd-card textarea {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  color: #e5e7eb;
+}
+
+.jd-card textarea {
+  min-height: 120px;
+}
+
+.jd-card button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.jd-card button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* ================= TABLE ================= */
+
+.table-card {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 22px;
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 18px;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.view-shortlisted-btn {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.limit-input-wrapper {
+  margin: 14px 0;
+}
+
+.limit-input-wrapper input {
+  width: 280px;
+  padding: 10px 14px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  color: #e5e7eb;
+}
+
+.table-scroll {
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #020617;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+th {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #94a3b8;
+  padding: 14px;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.match {
+  color: #38bdf8;
+}
+
+/* BUTTONS */
+
+.view-btn {
+  padding: 6px 12px;
+  border: 1px solid #38bdf8;
+  background: transparent;
+  color: #38bdf8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.accept-btn {
+  background: #16a34a;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.reject-btn {
+  background: #dc2626;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.status.accepted {
+  color: #22c55e;
+}
+
+/* ================= POPUP MODAL ================= */
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.shortlist-modal {
+  width: 900px;
+  max-width: 95%;
+  max-height: 80vh;
+  background: rgba(15, 23, 42, 0.96);
+  border-radius: 18px;
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Scroll inside popup table */
+
+.shortlist-table-wrapper {
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.shortlist-table-wrapper thead {
+  position: sticky;
+  top: 0;
+  background: #020617;
+}
+
+/* Popup actions */
+
+.shortlist-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.download-all-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.close-btn {
+  background: #dc2626;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
