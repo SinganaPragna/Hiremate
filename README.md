@@ -108,51 +108,36 @@ Hiremate follows a full-stack architecture consisting of a frontend, backend, da
 
 ## 8. Screenshots
 
-### Login Page
-![Login Page](screenshots/login.png)
+## 8. Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+### 1. Hiremate Home Page
+![Home Page](home.jpeg)
 
-### Resume Upload
-![Resume Upload](screenshots/resume-upload.png)
+### 2. Login Page – Candidate and Recruiter
+![Login Page](login.jpeg)
 
-### Job Description
-![Job Description](screenshots/job-description.png)
+### 3. Candidate Job Application Page
+![Apply for Job](apply-job.jpeg)
 
-### Resume Matching Score
-![Resume Matching Score](screenshots/matching-score.png)
+### 4. Candidate Application Tracking Dashboard
+![Application Tracking](Applicationstatus-progress.png)
 
-### Application Tracking
-![Application Tracking](screenshots/application-tracking.png)
+### 5. Application Details and Missing Skills Feedback
+![Missing Skills Feedback](feedback.png)
 
-## 9. Project Structure
+### 6. Recruiter Dashboard and ATS Screening Results
+![Recruiter Dashboard](recruiter-dashboard.png)
 
-```text
-Hiremate/
-│
-├── frontend/
-│   ├── src/
-│   └── package.json
-│
-├── backend/
-│   ├── routes/
-│   ├── controllers/
-│   └── package.json
-│
-├── python-service/
-│   ├── app.py
-│   └── requirements.txt
-│
-├── screenshots/
-│
-├── .gitignore
-└── README.md
-```
+### 7. ATS Screening Results
+![ATS Results](ATS-Results.png)
 
-*Note: Update the folder and file names above to match your actual project structure.*
+### 8. Shortlisted Candidates
+![Shortlisted Candidates](Shortlisted.png)
 
-## 10. Installation and Setup
+
+
+
+## 9. Installation and Setup
 
 ### Prerequisites
 
@@ -208,7 +193,7 @@ Never upload actual passwords, API keys, or secret credentials to GitHub.
 
 Start the backend, frontend, and Python Flask service in their respective terminals using the commands configured in your project.
 
-## 11. Future Enhancements
+## 10. Future Enhancements
 
 - Improve resume parsing accuracy and support additional resume formats.
 - Introduce advanced candidate filtering based on skills and experience.
