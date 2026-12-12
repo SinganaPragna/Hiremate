@@ -1,5 +1,5 @@
 
-# Hiremate – Resume Screening & Application Tracking System
+# Hiremate – Automated Resume Screening & Application Tracking System
 
 ## 1. Project Overview
 
@@ -31,14 +31,30 @@ Hiremate aims to overcome these challenges by introducing NLP-based semantic res
 
 ## 4. Key Features
 
-- **Resume Upload:** Allows recruiters to upload candidate resumes through the web application.
-- **Job Description Management:** Enables recruiters to add and manage job descriptions.
-- **Resume Parsing:** Extracts relevant textual information from uploaded resumes.
-- **Semantic Resume Matching:** Uses Sentence Transformers to understand and compare resume and job description content.
-- **Similarity Score Generation:** Applies Cosine Similarity to calculate matching scores.
-- **Candidate Evaluation:** Helps recruiters identify candidates whose profiles are relevant to job requirements.
-- **Application Tracking:** Allows recruiters to manage and monitor candidate application statuses.
-- **Centralized Management:** Provides an organized interface for handling recruitment-related information.
+- **User Registration and Login:** Provides separate access for candidates and recruiters through the application.
+
+- **Job Role Selection:** Allows candidates to browse and select relevant job categories or roles before applying.
+
+- **Resume Upload:** Enables candidates to upload their resumes along with the required personal and professional details while submitting job applications.
+
+- **Job Description Management:** Allows recruiters to select a job role and provide or manage the corresponding job description.
+
+- **Resume Parsing:** Extracts relevant textual information, skills, qualifications, and experience from uploaded resumes.
+
+- **Semantic Resume Matching:** Uses Sentence Transformers (all-MiniLM-L6-v2) to understand and compare resume content with job description requirements.
+
+- **Similarity Score Generation:** Applies Cosine Similarity to calculate matching scores between candidate resumes and job descriptions.
+
+- **Candidate Evaluation:** Displays analyzed candidate information and matching scores in a structured table, helping recruiters identify suitable applicants.
+
+- **Missing Skills Feedback:** Identifies skills required by the job description that are missing from a candidate's resume and provides feedback to help candidates understand areas for improvement.
+
+- **Application Status Management:** Enables recruiters to review applications and update candidate application statuses.
+
+- **Application Status Tracking:** Allows candidates to log in and view the current status of their submitted job applications.
+
+- **Centralized Recruitment Management:** Provides an organized platform for recruiters to manage job roles, candidate applications, resume screening, and recruitment activities.
+
 
 ## 5. Technologies Used
 
@@ -55,15 +71,30 @@ Hiremate aims to overcome these challenges by introducing NLP-based semantic res
 
 ## 6. System Workflow
 
-1. The recruiter accesses the Hiremate web application.
-2. The recruiter uploads candidate resumes.
-3. The recruiter provides the relevant job description.
-4. The backend processes the uploaded resume and communicates with the Python Flask NLP service.
-5. The system extracts the relevant textual information from the resume.
-6. The Sentence Transformers model (all-MiniLM-L6-v2) converts the resume and job description text into semantic embeddings.
-7. Cosine Similarity measures the similarity between the generated embeddings.
-8. The system generates a matching score to help evaluate candidate relevance.
-9. Recruiters can review candidate information and manage application statuses.
+Hiremate follows a two-sided recruitment workflow involving candidates and recruiters.
+
+### Candidate Workflow
+
+1. Candidates register or log in to the Hiremate application.
+2. Candidates browse and select the relevant job category or role.
+3. Candidates enter their personal and professional details required for the job application.
+4. Candidates upload their resumes and submit their applications.
+5. The submitted application details and resumes are stored in the system.
+6. Candidates can log in to view and track the status of their submitted applications.
+7. Candidates receive missing skills feedback based on the comparison between their resumes and the selected job description, helping them identify skills that need improvement.
+
+### Recruiter Workflow
+
+1. Recruiters log in to the recruiter platform.
+2. Recruiters select the specific job role or category for which they want to screen candidates.
+3. Recruiters provide the corresponding job description, including the required skills and qualifications.
+4. The system retrieves candidate resumes submitted under the selected job role.
+5. The NLP service processes the resumes and job description using the Sentence Transformers model (all-MiniLM-L6-v2).
+6. The model generates semantic embeddings, and Cosine Similarity calculates the similarity scores between resumes and the job description.
+7. The system identifies relevant and missing skills by comparing candidate resume content with job requirements.
+8. An analyzed candidate results table is displayed with candidate details, matching scores, and relevant skill information.
+9. Recruiters review the results, shortlist suitable candidates, and update their application statuses.
+10. Updated application statuses are available for candidates to view through their accounts.
 
 ## 7. Project Architecture
 
